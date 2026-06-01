@@ -1,0 +1,2 @@
+timestamp,model_type,predicted_class,confidence,contamination
+2025-11-14 22:26:49.675495,detection,waxed,0.6364859342575073,0.0

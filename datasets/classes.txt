@@ -1,0 +1,2 @@
+waxed
+non_waxed

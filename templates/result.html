@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Detection Result</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { 
+            font-family: Arial; 
+            padding: 20px; 
+            background: #f5f5f5;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            font-size: 18px;
+        }
+        .title {
+            font-size: 24px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        .line { margin: 8px 0; }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <div class="title">Detection Result</div>
+
+    <div class="line">Model: {{ result.model }}</div>
+    <div class="line">Class: {{ result.class }}</div>
+    <div class="line">Confidence: {{ result.confidence }}</div>
+    <div class="line">Timestamp: {{ result.timestamp }}</div>
+</div>
+
+</body>
+</html>

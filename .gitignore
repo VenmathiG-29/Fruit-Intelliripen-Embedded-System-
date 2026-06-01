@@ -1,0 +1,27 @@
+# Models
+*.h5
+*.pt
+
+# YOLO runs
+runs/
+
+# Uploads and generated outputs
+static/uploads/
+static/results/
+
+# Cache
+*.cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Training datasets
+datasets/train/
+datasets/val/
+
+# Optional large datasets
+datasets/images/
+datasets/labels/
